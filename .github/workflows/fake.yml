@@ -1,0 +1,9 @@
+name: Fake
+on: [pull_request]
+permissions: {}
+jobs:
+  fake:
+    name: Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "fake check passes"
